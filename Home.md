@@ -30,6 +30,8 @@ conda update conda
 ```
 conda install -c erik psychopy=1.80.01dev
 ```
+** Here you want to add your own conda recipe **
+** you need to figure out how to include pandas (easy) and pyglet (version 1.2.4) **
 Answer 'yes' to all questions.  This will take a while - it is downloading all of the packages necessary for psychopy
 
 ### Pyglet (if you have OSX 10.10)
